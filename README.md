@@ -39,23 +39,22 @@ The system uses **LBPH (Local Binary Patterns Histogram)** face recognition to i
 
 ## 📂 Project Structure
 
+```
 AI-Powered-Attendance-System/
-│── main.py # Attendance marking logic
-│── register.py # Face registration
-│── train.py # Model training
+│── main.py              # Attendance marking logic
+│── register.py          # Face registration
+│── train.py             # Model training
 │── requirements.txt
 │── README.md
 │── .gitignore
 │
 ├── data/
-│ └── haarcascade_frontalface.xml
+│   └── haarcascade_frontalface.xml
 │
-├── dataset/ # Face images (ignored in GitHub)
-├── model/ # Trained model (ignored)
-└── attendance/ # attendance.csv (ignored)
-
-yaml
-Copy code
+├── dataset/             # Face images (ignored in GitHub)
+├── model/               # Trained model (ignored)
+└── attendance/          # attendance.csv (ignored)
+```
 
 ---
 
@@ -74,56 +73,71 @@ Copy code
 ### 1️⃣ Install dependencies
 ```bash
 pip install -r requirements.txt
-2️⃣ Register a user
-bash
-Copy code
-python register.py
-3️⃣ Train the model
-bash
-Copy code
-python train.py
-4️⃣ Mark attendance
-bash
-Copy code
-python main.py
-🧾 Attendance Format (CSV)
-pgsql
-Copy code
-Name,Date,Time
-Example:
+```
 
-makefile
-Copy code
+### 2️⃣ Register a user
+```bash
+python register.py
+```
+
+### 3️⃣ Train the model
+```bash
+python train.py
+```
+
+### 4️⃣ Mark attendance
+```bash
+python main.py
+```
+
+---
+
+## 🧾 Attendance Format (CSV)
+
+```
+Name,Date,Time
+```
+
+**Example:**
+```
 Sarthak,2025-01-01,10:15:42
-📸 Screenshots
+```
+
+---
+
+## 📸 Screenshots
+
 (Add screenshots of face registration, recognition window, and CSV output)
 
-cpp
-Copy code
+```
 screenshots/
 ├── register.png
 ├── recognition.png
 └── attendance.png
-🔮 Future Improvements
-Prevent duplicate attendance per day
+```
 
-GUI using Streamlit or Tkinter
+---
 
-Database integration (SQLite/MySQL)
+## 🔮 Future Improvements
 
-Cloud deployment using Flask
+- Prevent duplicate attendance per day  
+- GUI using Streamlit or Tkinter  
+- Database integration (SQLite/MySQL)  
+- Cloud deployment using Flask  
 
-👤 Author
-Sarthak Arora
-GitHub: https://github.com/AroraTheGreat
+---
 
-⭐ Why This Project Matters
+## 👤 Author
+
+**Sarthak Arora**  
+GitHub: https://github.com/AroraTheGreat  
+
+---
+
+## ⭐ Why This Project Matters
+
 This project demonstrates:
-
-Practical use of AI & Computer Vision
-
-End-to-end system design
-
-Real-world problem solving
-
-Clean and maintainable Python code
+- Practical use of **AI & Computer Vision**
+- End-to-end system design
+- Real-world problem solving
+- Clean and maintainable Python code
