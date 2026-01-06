@@ -1,19 +1,123 @@
-# AI Face Recognition Attendance System
+.
 
-## Description
-An AI-powered attendance system using face recognition to automatically mark attendance.
+📌 AI-Powered Attendance System
 
-## Tech Stack
-- Python
-- OpenCV
-- face_recognition
+An AI-powered face recognition attendance system built using Python and OpenCV that automatically marks attendance in real time using a webcam.
 
-## How to Run
-1. Install dependencies
-2. Add face image in data folder
-3. Run main.py
+🔍 Problem Statement
 
-## Future Scope
-- GUI integration
-- Database storage
-- Cloud deployment
+Traditional attendance systems are time-consuming and prone to proxy or manual errors.
+This project automates the attendance process using computer vision and face recognition, ensuring accuracy, efficiency, and ease of use.
+
+💡 Solution Overview
+
+The system uses LBPH (Local Binary Patterns Histogram) face recognition to identify registered users through a live webcam feed and automatically records their attendance with date and time in a CSV file.
+
+🚀 Features
+
+Face registration using webcam
+
+Face recognition using LBPH algorithm
+
+Real-time face detection & recognition
+
+Automatic attendance logging
+
+CSV-based attendance storage
+
+Simple & modular code structure
+
+🛠️ Tech Stack
+
+Python
+
+OpenCV (opencv-contrib-python)
+
+Haar Cascade Classifier
+
+CSV file handling
+
+📂 Project Structure
+AI-Powered-Attendance-System/
+│── main.py              # Attendance marking logic
+│── register.py          # Face registration
+│── train.py             # Model training
+│── requirements.txt
+│── README.md
+│── .gitignore
+│
+├── data/
+│   └── haarcascade_frontalface.xml
+│
+├── dataset/             # Face images (ignored in GitHub)
+├── model/               # Trained model (ignored)
+└── attendance/          # attendance.csv (ignored)
+
+⚙️ How It Works (Flow)
+
+User registers their face using the webcam
+
+Face images are stored locally in a dataset
+
+LBPH model is trained on registered faces
+
+Live webcam feed is matched against trained model
+
+Recognized user’s name, date, and time are stored in attendance.csv
+
+▶️ How to Run the Project
+1️⃣ Install dependencies
+pip install -r requirements.txt
+
+2️⃣ Register a user
+python register.py
+
+3️⃣ Train the model
+python train.py
+
+4️⃣ Mark attendance
+python main.py
+
+🧾 Attendance Format (CSV)
+Name,Date,Time
+
+
+Example:
+
+Sarthak,2025-01-01,10:15:42
+
+📸 Screenshots (Add Here)
+
+(Add screenshots of face registration, recognition window, and CSV output)
+
+screenshots/
+├── register.png
+├── recognition.png
+└── attendance.png
+
+🔮 Future Improvements
+
+Prevent duplicate attendance per day
+
+GUI using Streamlit or Tkinter
+
+Database integration (SQLite/MySQL)
+
+Cloud deployment using Flask
+
+👤 Author
+
+Sarthak Arora
+GitHub: https://github.com/AroraTheGreat
+
+⭐ Why This Project Matters
+
+This project demonstrates:
+
+Practical use of AI & Computer Vision
+
+End-to-end system design
+
+Real-world problem solving
+
+Clean and maintainable Python code
