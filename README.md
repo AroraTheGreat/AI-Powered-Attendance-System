@@ -1,102 +1,110 @@
-.
+# 📌 AI-Powered Attendance System
 
-📌 AI-Powered Attendance System
+An AI-powered face recognition attendance system built using **Python** and **OpenCV** that automatically marks attendance in real time using a webcam.
 
-An AI-powered face recognition attendance system built using Python and OpenCV that automatically marks attendance in real time using a webcam.
+---
 
-🔍 Problem Statement
+## 🔍 Problem Statement
 
-Traditional attendance systems are time-consuming and prone to proxy or manual errors.
-This project automates the attendance process using computer vision and face recognition, ensuring accuracy, efficiency, and ease of use.
+Traditional attendance systems are time-consuming and prone to proxy or manual errors.  
+This project automates the attendance process using **computer vision and face recognition**, ensuring accuracy, efficiency, and ease of use.
 
-💡 Solution Overview
+---
 
-The system uses LBPH (Local Binary Patterns Histogram) face recognition to identify registered users through a live webcam feed and automatically records their attendance with date and time in a CSV file.
+## 💡 Solution Overview
 
-🚀 Features
+The system uses **LBPH (Local Binary Patterns Histogram)** face recognition to identify registered users through a live webcam feed and automatically records their attendance with **date and time** in a CSV file.
 
-Face registration using webcam
+---
 
-Face recognition using LBPH algorithm
+## 🚀 Features
 
-Real-time face detection & recognition
+- Face registration using webcam  
+- Face recognition using LBPH algorithm  
+- Real-time face detection & recognition  
+- Automatic attendance logging  
+- CSV-based attendance storage  
+- Simple & modular code structure  
 
-Automatic attendance logging
+---
 
-CSV-based attendance storage
+## 🛠️ Tech Stack
 
-Simple & modular code structure
+- Python  
+- OpenCV (opencv-contrib-python)  
+- Haar Cascade Classifier  
+- CSV file handling  
 
-🛠️ Tech Stack
+---
 
-Python
+## 📂 Project Structure
 
-OpenCV (opencv-contrib-python)
-
-Haar Cascade Classifier
-
-CSV file handling
-
-📂 Project Structure
 AI-Powered-Attendance-System/
-│── main.py              # Attendance marking logic
-│── register.py          # Face registration
-│── train.py             # Model training
+│── main.py # Attendance marking logic
+│── register.py # Face registration
+│── train.py # Model training
 │── requirements.txt
 │── README.md
 │── .gitignore
 │
 ├── data/
-│   └── haarcascade_frontalface.xml
+│ └── haarcascade_frontalface.xml
 │
-├── dataset/             # Face images (ignored in GitHub)
-├── model/               # Trained model (ignored)
-└── attendance/          # attendance.csv (ignored)
+├── dataset/ # Face images (ignored in GitHub)
+├── model/ # Trained model (ignored)
+└── attendance/ # attendance.csv (ignored)
 
-⚙️ How It Works (Flow)
+yaml
+Copy code
 
-User registers their face using the webcam
+---
 
-Face images are stored locally in a dataset
+## ⚙️ How It Works (Flow)
 
-LBPH model is trained on registered faces
+1. User registers their face using the webcam  
+2. Face images are stored locally in a dataset  
+3. LBPH model is trained on registered faces  
+4. Live webcam feed is matched against the trained model  
+5. Recognized user’s **name, date, and time** are stored in `attendance.csv`
 
-Live webcam feed is matched against trained model
+---
 
-Recognized user’s name, date, and time are stored in attendance.csv
+## ▶️ How to Run the Project
 
-▶️ How to Run the Project
-1️⃣ Install dependencies
+### 1️⃣ Install dependencies
+```bash
 pip install -r requirements.txt
-
 2️⃣ Register a user
+bash
+Copy code
 python register.py
-
 3️⃣ Train the model
+bash
+Copy code
 python train.py
-
 4️⃣ Mark attendance
+bash
+Copy code
 python main.py
-
 🧾 Attendance Format (CSV)
+pgsql
+Copy code
 Name,Date,Time
-
-
 Example:
 
+makefile
+Copy code
 Sarthak,2025-01-01,10:15:42
-
-📸 Screenshots (Add Here)
-
+📸 Screenshots
 (Add screenshots of face registration, recognition window, and CSV output)
 
+cpp
+Copy code
 screenshots/
 ├── register.png
 ├── recognition.png
 └── attendance.png
-
 🔮 Future Improvements
-
 Prevent duplicate attendance per day
 
 GUI using Streamlit or Tkinter
@@ -106,12 +114,10 @@ Database integration (SQLite/MySQL)
 Cloud deployment using Flask
 
 👤 Author
-
 Sarthak Arora
 GitHub: https://github.com/AroraTheGreat
 
 ⭐ Why This Project Matters
-
 This project demonstrates:
 
 Practical use of AI & Computer Vision
