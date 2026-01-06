@@ -1,19 +1,41 @@
-# AI Face Recognition Attendance System
+# AI-Powered Attendance System
 
-## Description
-An AI-powered attendance system using face recognition to automatically mark attendance.
+An AI-powered attendance system using real-time webcam face recognition (LBPH) built with Python and OpenCV.
 
-## Tech Stack
+---
+
+## ❓ What It Does
+This project:
+✔ Registers user face data  
+✔ Trains a face recognition model  
+✔ Marks attendance automatically with date & time
+
+---
+
+## 📦 Features
+- Register multiple users
+- Train face recognition model (LBPH)
+- Real-time face recognition
+- Attendance logged with CSV
+- Clean code structure
+
+---
+
+## 🛠 Tech Stack
 - Python
-- OpenCV
-- face_recognition
+- OpenCV (opencv-contrib-python)
+- Haar Cascade Classifier
+- Local CSV file storage
 
-## How to Run
-1. Install dependencies
-2. Add face image in data folder
-3. Run main.py
+---
 
-## Future Scope
-- GUI integration
-- Database storage
-- Cloud deployment
+## 📁 Project Structure
+AI-Powered-Attendance-System/
+├─ main.py
+├─ register.py
+├─ train.py
+├─ requirements.txt
+├─ README.md
+├─ .gitignore
+├─ data/
+│ └─ haarcascade_frontalface.xml
